@@ -12,7 +12,6 @@ A full-stack web application to record daily expenses and understand where your 
 - Responsive design for mobile and desktop
 
 ## Tech Stack
-
 - Frontend: HTML, CSS, JavaScript
 - Backend: Java, Spring Boot, Spring Data JPA
 - Database: H2 (file-based)
